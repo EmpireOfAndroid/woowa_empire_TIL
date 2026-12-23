@@ -70,7 +70,9 @@
 
 ## ✍️ 참여 방법
 
-1. [템플릿](TEMPLATE.md)을 복사해 `아이디/날짜.md` 파일을 만듭니다. 예: `chohs4164/2026-12-22.md`
+1. [템플릿](TEMPLATE.md)을 복사해 **본인 폴더 안에** `날짜.md` 파일을 만듭니다. 예: `chohs4164/2026-12-22.md`
+
+   폴더 바로가기: [cbnuleehyunwoo](cbnuleehyunwoo), [chohs4164](chohs4164), [eungyeong12](eungyeong12), [first-woosun](first-woosun)
 
    ```md
    # 2026-12-22
