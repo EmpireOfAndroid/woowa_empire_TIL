@@ -19,7 +19,7 @@
       <b>chohs4164</b><br><br>
       이번 주 <b>1/3일</b><br>
       최근 7일 <b>1/7일</b><br>
-      🔥 연속 <b>1일</b><br>
+      🔥 연속 <b>0일</b><br>
       누적 <b>1일</b><br>
       <a href="https://github.com/EmpireOfAndroid/woowa_empire_TIL/commits/main/?author=chohs4164">기록 보기</a>
     </td>
