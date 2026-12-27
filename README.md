@@ -17,7 +17,7 @@
       <b>🥇 1위</b><br><br>
       <a href="https://github.com/chohs4164"><img src="https://github.com/chohs4164.png?size=160" width="100" alt="chohs4164 프로필 사진"></a><br>
       <b>chohs4164</b><br><br>
-      이번 주 <b>1/3일</b><br>
+      이번 주 <b>0/3일</b><br>
       최근 7일 <b>1/7일</b><br>
       🔥 연속 <b>0일</b><br>
       누적 <b>1일</b><br>
