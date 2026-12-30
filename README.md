@@ -25,6 +25,16 @@
     </td>
     <td align="center" valign="top" width="25%">
       <b>🥈 2위</b><br><br>
+      <a href="https://github.com/eungyeong12"><img src="https://github.com/eungyeong12.png?size=160" width="100" alt="eungyeong12 프로필 사진"></a><br>
+      <b>eungyeong12</b><br><br>
+      이번 주 <b>1/3일</b><br>
+      최근 7일 <b>1/7일</b><br>
+      🔥 연속 <b>1일</b><br>
+      누적 <b>1일</b><br>
+      <a href="https://github.com/EmpireOfAndroid/woowa_empire_TIL/commits/main/?author=eungyeong12">기록 보기</a>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <b>🥈 2위</b><br><br>
       <a href="https://github.com/first-woosun"><img src="https://github.com/first-woosun.png?size=160" width="100" alt="first-woosun 프로필 사진"></a><br>
       <b>first-woosun</b><br><br>
       이번 주 <b>1/3일</b><br>
@@ -42,16 +52,6 @@
       🔥 연속 <b>0일</b><br>
       누적 <b>0일</b><br>
       <a href="https://github.com/EmpireOfAndroid/woowa_empire_TIL/commits/main/?author=cbnuleehyunwoo">기록 보기</a>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <b>도전 대기 중</b><br><br>
-      <a href="https://github.com/eungyeong12"><img src="https://github.com/eungyeong12.png?size=160" width="100" alt="eungyeong12 프로필 사진"></a><br>
-      <b>eungyeong12</b><br><br>
-      이번 주 <b>0/3일</b><br>
-      최근 7일 <b>0/7일</b><br>
-      🔥 연속 <b>0일</b><br>
-      누적 <b>0일</b><br>
-      <a href="https://github.com/EmpireOfAndroid/woowa_empire_TIL/commits/main/?author=eungyeong12">기록 보기</a>
     </td>
   </tr>
 </table>
